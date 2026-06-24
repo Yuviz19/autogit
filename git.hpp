@@ -6,7 +6,7 @@
 
 struct CommandResult {
   std::string output;
-  int exitCode;
+  int exitCode = -1;
 };
 
 CommandResult executeCommand(const std::string &command);
